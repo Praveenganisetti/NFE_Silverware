@@ -53,6 +53,25 @@ void gpio_init(void)
 
 
 
+// buzzer pin is initialized late so programming pins stay usable at boot
+int gpio_init_buzzer(void)
+{
+#ifdef BUZZER_ENABLE
+	GPIO_InitTypeDef GPIO_InitStructure;
+
+	GPIO_InitStructure.GPIO_Pin = BUZZER_PIN;
+	GPIO_InitStructure.GPIO_Mode = GPIO_Mode_OUT;
+	GPIO_InitStructure.GPIO_OType = GPIO_OType_PP;
+	GPIO_InitStructure.GPIO_PuPd = GPIO_PuPd_NOPULL;
+
+	GPIO_Init(BUZZER_PIN_PORT, &GPIO_InitStructure);
+	return 1;
+#else
+	return 0;
+#endif
+}
+
+
 // init fpv pin separately because it may use SWDAT/SWCLK don't want to enable it right away
 int gpio_init_fpv(void)
 {

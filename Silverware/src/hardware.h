@@ -64,10 +64,20 @@
 #define HW_I2C_PINS_PA910
 
 // pins for software i2c
+#ifdef CH32V005_test_board
+// NOTE (CH32V005): I2C (PC1/PC2) and SPI (PC5/PC6/PC7) are active together.
+// PC1 is also the default SPI_NSS, so CS is a software GPIO. Keep the two
+// pin groups disjoint; see the bus-overlap block in targets.h.
+#define SOFTI2C_SDAPIN GPIO_Pin_1
+#define SOFTI2C_SDAPORT GPIOC
+#define SOFTI2C_SCLPIN GPIO_Pin_2
+#define SOFTI2C_SCLPORT GPIOC
+#else
 #define SOFTI2C_SDAPIN GPIO_Pin_10
 #define SOFTI2C_SDAPORT GPIOA
 #define SOFTI2C_SCLPIN GPIO_Pin_9
 #define SOFTI2C_SCLPORT GPIOA
+#endif
 #define SOFTI2C_GYRO_ADDRESS 0x68
 
 
@@ -114,6 +124,12 @@
 
 // pwm pin initialization
 // enable the pwm pins to be used here ( multiple pins ok)
+#ifdef CH32V005_test_board
+#define PWM_PD2
+#define PWM_PA1
+#define PWM_PC3
+#define PWM_PC4
+#else
 //#define PWM_PA0
 //#define PWM_PA1
 //#define PWM_PA2
@@ -128,6 +144,7 @@
 //#define PWM_PA11
 //#define PWM_PB0
 #define PWM_PB1
+#endif
 
 
 // RGB led type ws2812 - ws2813
@@ -137,21 +154,36 @@
 
 
 // pin / port for the RGB led ( programming port ok )
+#ifdef CH32V005_test_board
+#define RGB_PIN GPIO_Pin_3
+#define RGB_PORT GPIOD
+#else
 #define RGB_PIN GPIO_Pin_11
 #define RGB_PORT GPIOA
+#endif
 
 
 // pin for fpv switch ( turns off at failsafe )
 // GPIO_Pin_13 // SWDAT - GPIO_Pin_14 // SWCLK  
 // if programming pin, will not flash after bind
+#ifdef CH32V005_test_board
+#define FPV_PIN GPIO_Pin_4
+#define FPV_PORT GPIOD
+#else
 #define FPV_PIN GPIO_Pin_13
-#define FPV_PORT GPIOA 
+#define FPV_PORT GPIOA
+#endif
 
 
 // BUZZER pin settings - buzzer active "high"
 // SWDAT and SWCLK pins OK here
 // GPIO_Pin_13 // SWDAT - GPIO_Pin_14 // SWCLK 
+#ifdef CH32V005_test_board
+#define BUZZER_PIN       GPIO_Pin_5
+#define BUZZER_PIN_PORT  GPIOD
+#else
 #define BUZZER_PIN       GPIO_Pin_14
 #define BUZZER_PIN_PORT  GPIOA
+#endif
 // x (micro)seconds after loss of tx or low bat before buzzer starts
 #define BUZZER_DELAY     30e6 

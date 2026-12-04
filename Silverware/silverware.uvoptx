@@ -373,7 +373,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\control.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\control.c</PathWithFileName>
       <FilenameWithoutPath>control.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -385,7 +385,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\main.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\main.c</PathWithFileName>
       <FilenameWithoutPath>main.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -397,7 +397,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\buzzer.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\buzzer.c</PathWithFileName>
       <FilenameWithoutPath>buzzer.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -409,7 +409,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\flash.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\flash.c</PathWithFileName>
       <FilenameWithoutPath>flash.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -421,7 +421,7 @@
       <tvExp>1</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\gestures.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\gestures.c</PathWithFileName>
       <FilenameWithoutPath>gestures.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -433,7 +433,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\gesture_detect.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\gesture_detect.c</PathWithFileName>
       <FilenameWithoutPath>gesture_detect.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -445,7 +445,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\rx_bayang_protocol.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\rx_bayang_protocol.c</PathWithFileName>
       <FilenameWithoutPath>rx_bayang_protocol.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -457,7 +457,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\rx_bayang_protocol_telemetry_autobind.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\rx_bayang_protocol_telemetry_autobind.c</PathWithFileName>
       <FilenameWithoutPath>rx_bayang_protocol_telemetry_autobind.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -469,7 +469,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\rx_bayang_protocol_ble.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\rx_bayang_protocol_ble.c</PathWithFileName>
       <FilenameWithoutPath>rx_bayang_protocol_ble.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -481,7 +481,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\rx_bayang_ble_app.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\rx_bayang_ble_app.c</PathWithFileName>
       <FilenameWithoutPath>rx_bayang_ble_app.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -493,7 +493,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\rx_bayang_protocol_telemetry.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\rx_bayang_protocol_telemetry.c</PathWithFileName>
       <FilenameWithoutPath>rx_bayang_protocol_telemetry.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -505,7 +505,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\rx_nrf24_bayang_telemetry.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\rx_nrf24_bayang_telemetry.c</PathWithFileName>
       <FilenameWithoutPath>rx_nrf24_bayang_telemetry.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -517,7 +517,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\rx_sbus.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\rx_sbus.c</PathWithFileName>
       <FilenameWithoutPath>rx_sbus.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -529,7 +529,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\rx_dsm.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\rx_dsm.c</PathWithFileName>
       <FilenameWithoutPath>rx_dsm.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -541,7 +541,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\rx_crsf.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\rx_crsf.c</PathWithFileName>
       <FilenameWithoutPath>rx_crsf.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -553,7 +553,7 @@
       <tvExp>1</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\rx_ibus.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\rx_ibus.c</PathWithFileName>
       <FilenameWithoutPath>rx_ibus.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -565,7 +565,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\led.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\led.c</PathWithFileName>
       <FilenameWithoutPath>led.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -577,7 +577,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\rgb_led.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\rgb_led.c</PathWithFileName>
       <FilenameWithoutPath>rgb_led.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -589,7 +589,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\sixaxis.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\sixaxis.c</PathWithFileName>
       <FilenameWithoutPath>sixaxis.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -601,7 +601,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\motorcurve.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\motorcurve.c</PathWithFileName>
       <FilenameWithoutPath>motorcurve.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -613,7 +613,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\util.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\util.c</PathWithFileName>
       <FilenameWithoutPath>util.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -625,7 +625,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\stickvector.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\stickvector.c</PathWithFileName>
       <FilenameWithoutPath>stickvector.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -637,7 +637,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\imu.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\imu.c</PathWithFileName>
       <FilenameWithoutPath>imu.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -649,7 +649,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\flip_sequencer.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\flip_sequencer.c</PathWithFileName>
       <FilenameWithoutPath>flip_sequencer.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -661,7 +661,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\filter.cpp</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\filter.cpp</PathWithFileName>
       <FilenameWithoutPath>filter.cpp</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -673,7 +673,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\angle_pid.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\angle_pid.c</PathWithFileName>
       <FilenameWithoutPath>angle_pid.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -685,7 +685,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\pid.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\pid.c</PathWithFileName>
       <FilenameWithoutPath>pid.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -697,7 +697,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\defines.h</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\defines.h</PathWithFileName>
       <FilenameWithoutPath>defines.h</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -709,7 +709,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\hardware.h</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\hardware.h</PathWithFileName>
       <FilenameWithoutPath>hardware.h</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -721,7 +721,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\targets.h</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\targets.h</PathWithFileName>
       <FilenameWithoutPath>targets.h</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -733,7 +733,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\config.h</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\config.h</PathWithFileName>
       <FilenameWithoutPath>config.h</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -745,7 +745,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\debug.h</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\debug.h</PathWithFileName>
       <FilenameWithoutPath>debug.h</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -757,7 +757,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_softserial.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_softserial.c</PathWithFileName>
       <FilenameWithoutPath>drv_softserial.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -769,7 +769,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\serial_4way.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\serial_4way.c</PathWithFileName>
       <FilenameWithoutPath>serial_4way.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -781,7 +781,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\serial_4way_stk500v2.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\serial_4way_stk500v2.c</PathWithFileName>
       <FilenameWithoutPath>serial_4way_stk500v2.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -793,7 +793,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\serial_4way_avrootloader.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\serial_4way_avrootloader.c</PathWithFileName>
       <FilenameWithoutPath>serial_4way_avrootloader.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -813,7 +813,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_adc.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_adc.c</PathWithFileName>
       <FilenameWithoutPath>drv_adc.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -825,7 +825,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_clk.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_clk.c</PathWithFileName>
       <FilenameWithoutPath>drv_clk.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -837,7 +837,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_fmc1.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_fmc1.c</PathWithFileName>
       <FilenameWithoutPath>drv_fmc1.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -849,7 +849,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_fmc2.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_fmc2.c</PathWithFileName>
       <FilenameWithoutPath>drv_fmc2.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -861,7 +861,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_gpio.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_gpio.c</PathWithFileName>
       <FilenameWithoutPath>drv_gpio.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -873,7 +873,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_i2c.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_i2c.c</PathWithFileName>
       <FilenameWithoutPath>drv_i2c.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -885,7 +885,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_pwm.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_pwm.c</PathWithFileName>
       <FilenameWithoutPath>drv_pwm.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -897,7 +897,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_esc.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_esc.c</PathWithFileName>
       <FilenameWithoutPath>drv_esc.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -909,7 +909,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_dshot.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_dshot.c</PathWithFileName>
       <FilenameWithoutPath>drv_dshot.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -921,7 +921,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_serial.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_serial.c</PathWithFileName>
       <FilenameWithoutPath>drv_serial.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -933,7 +933,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_softi2c.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_softi2c.c</PathWithFileName>
       <FilenameWithoutPath>drv_softi2c.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -945,7 +945,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_spi.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_spi.c</PathWithFileName>
       <FilenameWithoutPath>drv_spi.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -957,7 +957,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_spi_3wire.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_spi_3wire.c</PathWithFileName>
       <FilenameWithoutPath>drv_spi_3wire.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -969,7 +969,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_spi_none.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_spi_none.c</PathWithFileName>
       <FilenameWithoutPath>drv_spi_none.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -981,7 +981,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_time.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_time.c</PathWithFileName>
       <FilenameWithoutPath>drv_time.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -993,7 +993,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_xn297_3wire.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_xn297_3wire.c</PathWithFileName>
       <FilenameWithoutPath>drv_xn297_3wire.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1005,7 +1005,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_xn297.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_xn297.c</PathWithFileName>
       <FilenameWithoutPath>drv_xn297.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1017,7 +1017,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_hw_i2c.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_hw_i2c.c</PathWithFileName>
       <FilenameWithoutPath>drv_hw_i2c.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1029,7 +1029,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_rgb.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_rgb.c</PathWithFileName>
       <FilenameWithoutPath>drv_rgb.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1041,7 +1041,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>.\src\drv_dshot_dma.c</PathWithFileName>
+      <PathWithFileName>.\src\STM32F0XX\drv_dshot_dma.c</PathWithFileName>
       <FilenameWithoutPath>drv_dshot_dma.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1081,7 +1081,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_adc.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_adc.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_adc.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1093,7 +1093,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_can.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_can.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_can.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1105,7 +1105,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_cec.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_cec.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_cec.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1117,7 +1117,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_comp.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_comp.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_comp.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1129,7 +1129,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_crc.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_crc.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_crc.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1141,7 +1141,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_crs.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_crs.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_crs.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1153,7 +1153,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_dac.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_dac.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_dac.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1165,7 +1165,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_dbgmcu.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_dbgmcu.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_dbgmcu.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1177,7 +1177,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_dma.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_dma.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_dma.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1189,7 +1189,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_exti.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_exti.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_exti.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1201,7 +1201,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_flash.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_flash.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_flash.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1213,7 +1213,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_gpio.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_gpio.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_gpio.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1225,7 +1225,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_i2c.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_i2c.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_i2c.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1237,7 +1237,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_iwdg.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_iwdg.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_iwdg.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1249,7 +1249,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_misc.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_misc.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_misc.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1261,7 +1261,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_pwr.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_pwr.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_pwr.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1273,7 +1273,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_rcc.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_rcc.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_rcc.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1285,7 +1285,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_rtc.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_rtc.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_rtc.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1297,7 +1297,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_spi.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_spi.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_spi.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1309,7 +1309,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_syscfg.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_syscfg.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_syscfg.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1321,7 +1321,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_tim.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_tim.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_tim.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1333,7 +1333,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_usart.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_usart.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_usart.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
@@ -1345,7 +1345,7 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\stm32f0xx_wwdg.c</PathWithFileName>
+      <PathWithFileName>..\Libraries\STM32F0xx_StdPeriph_Driver\src\STM32F0XX\stm32f0xx_wwdg.c</PathWithFileName>
       <FilenameWithoutPath>stm32f0xx_wwdg.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>

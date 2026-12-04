@@ -1,13 +1,14 @@
 
 SDIR = .
-VPATH = $(SDIR)/Silverware/src:$(SDIR)/Utilities:$(SDIR)/Libraries/STM32F0xx_StdPeriph_Driver/src:$(SDIR)/Libraries/CMSIS/Device/ST/STM32F0xx/Source/Templates/arm
-SRC_C = $(wildcard $(SDIR)/Silverware/src/*.c) \
+VPATH = $(SDIR)/Silverware/src/STM32F0XX:$(SDIR)/Silverware/src/common:$(SDIR)/Utilities:$(SDIR)/Libraries/STM32F0xx_StdPeriph_Driver/src:$(SDIR)/Libraries/CMSIS/Device/ST/STM32F0xx/Source/Templates/arm
+SRC_C = $(wildcard $(SDIR)/Silverware/src/STM32F0XX/*.c) \
+	$(wildcard $(SDIR)/Silverware/src/common/*.c) \
 	$(wildcard $(SDIR)/Utilities/*.c) \
 	$(wildcard $(SDIR)/Libraries/STM32F0xx_StdPeriph_Driver/src/*.c)
-SRC_CXX = $(wildcard $(SDIR)/Silverware/src/*.cpp)
+SRC_CXX = $(wildcard $(SDIR)/Silverware/src/common/*.cpp)
 SRC_S = $(SDIR)/Libraries/CMSIS/Device/ST/STM32F0xx/Source/Templates/arm/startup_stm32f031.s
 
-CFLAGS := -I$(DIR)/Silverware/src -I$(SDIR)/Libraries/CMSIS/Device/ST/STM32F0xx/Include -I $(SDIR)/Libraries/CMSIS/Include -I $(SDIR)/Utilities -I $(SDIR)/Libraries/STM32F0xx_StdPeriph_Driver/inc
+CFLAGS := -I$(SDIR)/Silverware/src/STM32F0XX -I$(SDIR)/Silverware/src/common -I$(SDIR)/Libraries/CMSIS/Device/ST/STM32F0xx/Include -I $(SDIR)/Libraries/CMSIS/Include -I $(SDIR)/Utilities -I $(SDIR)/Libraries/STM32F0xx_StdPeriph_Driver/inc
 
 CPU = --cpu Cortex-M0
 
