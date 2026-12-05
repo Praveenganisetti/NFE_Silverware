@@ -1,0 +1,20 @@
+--target=riscv32-unknown-elf
+-DUSE_STDPERIPH_DRIVER
+-DCH32V005
+-ISilverware/src
+-ISilverware/src/common
+-ISilverware/src/CH32V005
+-ILibraries/RISC-V/CH32V002_004_005_006_007/Core
+-ILibraries/RISC-V/CH32V002_004_005_006_007/Peripheral/inc
+-ILibraries/RISC-V/CH32V002_004_005_006_007/User
+-isystem/home/praveen/kerneLab/toolchains/mrs-v240/MRS_Toolchain_Linux_X64_V240/Toolchain/RISC-V Embedded GCC15/lib/gcc/riscv32-wch-elf/15.2.0/include
+-isystem/home/praveen/kerneLab/toolchains/mrs-v240/MRS_Toolchain_Linux_X64_V240/Toolchain/RISC-V Embedded GCC15/lib/gcc/riscv32-wch-elf/15.2.0/include-fixed
+-isystem/home/praveen/kerneLab/toolchains/mrs-v240/MRS_Toolchain_Linux_X64_V240/Toolchain/RISC-V Embedded GCC15/riscv32-wch-elf/include
+-march=rv32ec_zmmul
+-mabi=ilp32e
+-Os
+-g
+-ffunction-sections
+-fdata-sections
+-fno-common
+-fsingle-precision-constant
