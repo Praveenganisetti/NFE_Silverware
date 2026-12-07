@@ -239,8 +239,12 @@
 //--fpmode=fast
 
 // overclock to 64Mhz
+// Not available on every MCU (e.g. CH32V005 is fixed at 48MHz); a target can
+// disable it by defining DISABLE_OVERCLOCK for its build.
 
+#ifndef DISABLE_OVERCLOCK
 #define ENABLE_OVERCLOCK
+#endif
 
 // used for pwm calculations
 #ifdef ENABLE_OVERCLOCK

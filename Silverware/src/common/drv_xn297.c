@@ -5,8 +5,8 @@
 #include "xn297.h"
 #include "defines.h"
 
-// all cases except 3 wires radio
-#if !defined (SOFTSPI_3WIRE)
+// all cases except 3-wire radio
+#if !defined(SOFTSPI_3WIRE) && !defined(HARDSPI_3WIRE)
 
 void xn_writereg( int reg , int val)
 {

@@ -1,1 +1,288 @@
 #include "project.h"
+#include <stdio.h>
+#include "drv_time.h"
+#include "defines.h"
+#include "util.h"
+
+#ifdef RX_SBUS
+
+#define SERIAL_BAUDRATE 100000
+#define SBUS_SYSTICK_TICKS_PER_US 6
+
+extern float rx[4];
+extern char aux[AUXNUMBER];
+extern char lastaux[AUXNUMBER];
+extern char auxchange[AUXNUMBER];
+extern float aux_analog[AUXNUMBER];
+extern float lastaux_analog[AUXNUMBER];
+extern char aux_analogchange[AUXNUMBER];
+int failsafe = 0;
+int rxmode = 0;
+int rx_ready = 0;
+
+#define RX_BUFF_SIZE 64
+volatile uint8_t rx_buffer[RX_BUFF_SIZE];
+volatile uint8_t rx_start = 0;
+volatile uint8_t rx_end = 0;
+volatile uint16_t rx_time[RX_BUFF_SIZE];
+
+volatile int framestarted = -1;
+uint8_t framestart = 0;
+
+unsigned long time_siglost;
+unsigned long time_lastframe;
+int frame_received = 0;
+int rx_state = 0;
+int bind_safety = 0;
+uint8_t data[25];
+
+int failsafe_sbus_failsafe = 0;
+int failsafe_siglost = 0;
+int failsafe_noframes = 0;
+
+int stat_framestartcount;
+int stat_timing_fail;
+int stat_garbage;
+int stat_frames_accepted = 0;
+int stat_frames_second;
+int stat_overflow;
+
+void USART1_IRQHandler(void) __attribute__((interrupt("WCH-Interrupt-fast")));
+void USART1_IRQHandler(void)
+{
+	static uint32_t lastticks;
+	uint32_t ticks = SysTick->CNT;
+	uint32_t elapsedticks = ticks - lastticks;
+	uint32_t elapsedus = elapsedticks / SBUS_SYSTICK_TICKS_PER_US;
+
+	lastticks = ticks;
+
+	rx_buffer[rx_end] = USART_ReceiveData(USART1);
+	if (elapsedus > 65535) elapsedus = 65535;
+	rx_time[rx_end] = (uint16_t)elapsedus;
+
+	if (USART_GetFlagStatus(USART1, USART_FLAG_ORE)) {
+		rx_time[rx_end] = 0xFFFE;
+		USART_ClearFlag(USART1, USART_FLAG_ORE);
+	}
+
+	rx_end++;
+	rx_end %= RX_BUFF_SIZE;
+}
+
+void sbus_init(void)
+{
+	if (gettime() < 2000000) return;
+
+	GPIO_InitTypeDef GPIO_InitStructure;
+	RCC_PB2PeriphClockCmd(RCC_PB2Periph_GPIOD | RCC_PB2Periph_USART1, ENABLE);
+
+	GPIO_InitStructure.GPIO_Pin = SERIAL_RX_PIN;
+	GPIO_InitStructure.GPIO_Speed = GPIO_Speed_30MHz;
+	GPIO_InitStructure.GPIO_Mode = GPIO_Mode_IN_FLOATING;
+	GPIO_Init(SERIAL_RX_PORT, &GPIO_InitStructure);
+
+	USART_InitTypeDef USART_InitStructure;
+	USART_InitStructure.USART_BaudRate = SERIAL_BAUDRATE;
+	USART_InitStructure.USART_WordLength = USART_WordLength_8b;
+	USART_InitStructure.USART_StopBits = USART_StopBits_2;
+	USART_InitStructure.USART_Parity = USART_Parity_No;
+	USART_InitStructure.USART_HardwareFlowControl = USART_HardwareFlowControl_None;
+	USART_InitStructure.USART_Mode = USART_Mode_Rx;
+	USART_Init(USART1, &USART_InitStructure);
+
+	USART_ITConfig(USART1, USART_IT_RXNE, ENABLE);
+	USART_Cmd(USART1, ENABLE);
+
+	NVIC_SetPriority(USART1_IRQn, 0);
+	NVIC_EnableIRQ(USART1_IRQn);
+
+	rxmode = !RXMODE_BIND;
+	framestarted = 0;
+}
+
+void rx_init(void)
+{
+}
+
+void checkrx()
+{
+	if (framestarted == 0) {
+		while (rx_end != rx_start) {
+			if (rx_buffer[rx_start] == 0x0f) {
+				framestart = rx_start;
+				framestarted = 1;
+				stat_framestartcount++;
+				break;
+			}
+			rx_start++;
+			rx_start %= RX_BUFF_SIZE;
+			stat_garbage++;
+		}
+	} else if (framestarted == 1) {
+		int size = 0;
+		if (rx_end > framestart) size = rx_end - framestart;
+		else size = RX_BUFF_SIZE - framestart + rx_end;
+
+		if (size >= 24) {
+			int timing_fail = 0;
+
+			for (int i = framestart; i < framestart + 25; i++) {
+				data[i - framestart] = rx_buffer[i % RX_BUFF_SIZE];
+				int symboltime = rx_time[i % RX_BUFF_SIZE];
+				if (symboltime > 1024 && i - framestart > 0) timing_fail = 1;
+			}
+
+			if (!timing_fail) {
+				frame_received = 1;
+
+				if (data[23] & (1 << 2)) {
+					if (!time_siglost) time_siglost = gettime();
+					if (gettime() - time_siglost > 1000000) {
+						failsafe_siglost = 1;
+					}
+				} else {
+					time_siglost = 0;
+					failsafe_siglost = 0;
+				}
+
+				if (data[23] & (1 << 3)) {
+					failsafe_sbus_failsafe = 1;
+				} else {
+					failsafe_sbus_failsafe = 0;
+				}
+			} else {
+				stat_timing_fail++;
+			}
+
+			rx_start = rx_end;
+			framestarted = 0;
+			bind_safety++;
+		}
+	} else if (framestarted < 0) {
+		sbus_init();
+	}
+
+	if (frame_received) {
+		int channels[9];
+
+		channels[0] = ((data[1] | data[2] << 8) & 0x07FF);
+		channels[1] = ((data[2] >> 3 | data[3] << 5) & 0x07FF);
+		channels[2] = ((data[3] >> 6 | data[4] << 2 | data[5] << 10) & 0x07FF);
+		channels[3] = ((data[5] >> 1 | data[6] << 7) & 0x07FF);
+		channels[4] = ((data[6] >> 4 | data[7] << 4) & 0x07FF);
+		channels[5] = ((data[7] >> 7 | data[8] << 1 | data[9] << 9) & 0x07FF);
+		channels[6] = ((data[9] >> 2 | data[10] << 6) & 0x07FF);
+		channels[7] = ((data[10] >> 5 | data[11] << 3) & 0x07FF);
+		channels[8] = ((data[12] | data[13] << 8) & 0x07FF);
+
+		if (rx_state == 0) {
+			static int frame_count = 0;
+			failsafe = 1;
+			rxmode = RXMODE_BIND;
+			if (channels[2] < 336) frame_count++;
+			if (frame_count > 130) {
+				if (stat_frames_second > 30) {
+					rx_state++;
+					rxmode = !RXMODE_BIND;
+				} else {
+					frame_count = 0;
+				}
+			}
+		}
+
+		if (rx_state == 1) {
+			channels[0] -= 993;
+			channels[1] -= 993;
+			channels[3] -= 993;
+
+			rx[0] = channels[0];
+			rx[1] = channels[1];
+			rx[2] = channels[3];
+
+			for (int i = 0; i < 3; i++) {
+				rx[i] *= 0.00122026f;
+			}
+
+			channels[2] -= 173;
+			rx[3] = 0.000610128f * channels[2];
+
+			if (rx[3] > 1) rx[3] = 1;
+			if (rx[3] < 0) rx[3] = 0;
+
+			if (aux[LEVELMODE]) {
+				if (aux[RACEMODE] && !aux[HORIZON]) {
+					if (ANGLE_EXPO_ROLL > 0.01) rx[0] = rcexpo(rx[0], ANGLE_EXPO_ROLL);
+					if (ACRO_EXPO_PITCH > 0.01) rx[1] = rcexpo(rx[1], ACRO_EXPO_PITCH);
+					if (ANGLE_EXPO_YAW > 0.01) rx[2] = rcexpo(rx[2], ANGLE_EXPO_YAW);
+				} else if (aux[HORIZON]) {
+					if (ANGLE_EXPO_ROLL > 0.01) rx[0] = rcexpo(rx[0], ANGLE_EXPO_ROLL);
+					if (ACRO_EXPO_PITCH > 0.01) rx[1] = rcexpo(rx[1], ACRO_EXPO_PITCH);
+					if (ANGLE_EXPO_YAW > 0.01) rx[2] = rcexpo(rx[2], ANGLE_EXPO_YAW);
+				} else {
+					if (ANGLE_EXPO_ROLL > 0.01) rx[0] = rcexpo(rx[0], ANGLE_EXPO_ROLL);
+					if (ACRO_EXPO_PITCH > 0.01) rx[1] = rcexpo(rx[1], ACRO_EXPO_PITCH);
+					if (ANGLE_EXPO_YAW > 0.01) rx[2] = rcexpo(rx[2], ANGLE_EXPO_YAW);
+				}
+			} else {
+				if (ACRO_EXPO_ROLL > 0.01) rx[0] = rcexpo(rx[0], ACRO_EXPO_ROLL);
+				if (ACRO_EXPO_PITCH > 0.01) rx[1] = rcexpo(rx[1], ACRO_EXPO_PITCH);
+				if (ACRO_EXPO_YAW > 0.01) rx[2] = rcexpo(rx[2], ACRO_EXPO_YAW);
+			}
+
+			aux[CHAN_5] = (channels[4] > 993) ? 1 : 0;
+			aux[CHAN_6] = (channels[5] > 993) ? 1 : 0;
+			aux[CHAN_7] = (channels[6] > 993) ? 1 : 0;
+			aux[CHAN_8] = (channels[7] > 993) ? 1 : 0;
+			aux[CHAN_9] = (channels[8] > 993) ? 1 : 0;
+
+#ifdef USE_ANALOG_AUX
+			aux_analog[CHAN_5] = (channels[4] - 173) * 0.000610128f;
+			aux_analog[CHAN_6] = (channels[5] - 173) * 0.000610128f;
+			aux_analog[CHAN_7] = (channels[6] - 173) * 0.000610128f;
+			aux_analog[CHAN_8] = (channels[7] - 173) * 0.000610128f;
+			aux_analog[CHAN_9] = (channels[8] - 173) * 0.000610128f;
+
+			aux_analogchange[CHAN_5] = (aux_analog[CHAN_5] != lastaux_analog[CHAN_5]) ? 1 : 0;
+			aux_analogchange[CHAN_6] = (aux_analog[CHAN_6] != lastaux_analog[CHAN_6]) ? 1 : 0;
+			aux_analogchange[CHAN_7] = (aux_analog[CHAN_7] != lastaux_analog[CHAN_7]) ? 1 : 0;
+			aux_analogchange[CHAN_8] = (aux_analog[CHAN_8] != lastaux_analog[CHAN_8]) ? 1 : 0;
+			aux_analogchange[CHAN_9] = (aux_analog[CHAN_9] != lastaux_analog[CHAN_9]) ? 1 : 0;
+
+			lastaux_analog[CHAN_5] = aux_analog[CHAN_5];
+			lastaux_analog[CHAN_6] = aux_analog[CHAN_6];
+			lastaux_analog[CHAN_7] = aux_analog[CHAN_7];
+			lastaux_analog[CHAN_8] = aux_analog[CHAN_8];
+			lastaux_analog[CHAN_9] = aux_analog[CHAN_9];
+#endif
+
+			time_lastframe = gettime();
+			if (bind_safety > 9) {
+				rx_ready = 1;
+				bind_safety = 10;
+			}
+		}
+
+		static int fps = 0;
+		static unsigned long secondtime = 0;
+
+		if (gettime() - secondtime > 1000000) {
+			stat_frames_second = fps;
+			fps = 0;
+			secondtime = gettime();
+		}
+		fps++;
+
+		frame_received = 0;
+	}
+
+	if (gettime() - time_lastframe > 1000000) {
+		failsafe_noframes = 1;
+	} else {
+		failsafe_noframes = 0;
+	}
+
+	failsafe = failsafe_noframes || failsafe_siglost || failsafe_sbus_failsafe;
+}
+
+#endif

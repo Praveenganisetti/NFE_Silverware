@@ -11,7 +11,10 @@ static unsigned long globalticks;
 #define SYS_CLOCK_FREQ_HZ 48000000
 #endif
 
+// SysTick runs from HCLK/8 (STCLK=0). With the fixed 48MHz clock that is 6MHz;
+// dividing the counter delta by TICKS_PER_US gives a 1MHz (1us) timebase.
 #define SYSTICK_TICK_HZ (SYS_CLOCK_FREQ_HZ / 8)
+#define TICKS_PER_US    (SYSTICK_TICK_HZ / 1000000)
 
 void time_init(void)
 {
@@ -35,8 +38,8 @@ unsigned long time_update(void)
 	lastticks = ticks;
 	elapsedticks += remainder;
 
-	quotient = elapsedticks / 6;
-	remainder = elapsedticks - quotient * 6;
+	quotient = elapsedticks / TICKS_PER_US;
+	remainder = elapsedticks - quotient * TICKS_PER_US;
 	globalticks += quotient;
 
 	return globalticks;

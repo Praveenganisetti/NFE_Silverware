@@ -455,10 +455,12 @@
 #if defined(RX_SBUS) || defined(RX_DSMX_2048) || defined(RX_DSM2_1024) || \
     defined(RX_CRSF) || defined(RX_IBUS)
 #define SOFTSPI_NONE
-// serial RX wiring (CH32 USART driver is part of task 3)
+// serial RX wiring
 #define SERIAL_RX_PIN GPIO_Pin_6
 #define SERIAL_RX_PORT GPIOD
+#define SERIAL_RX_SPEKBIND_BINDTOOL_PIN GPIO_Pin_4
 #else
+// #define HARDSPI_3WIRE
 #define SOFTSPI_3WIRE
 #define SPI_MOSI_PIN GPIO_Pin_6
 #define SPI_MOSI_PORT GPIOC
@@ -468,6 +470,9 @@
 #define SPI_SS_PORT GPIOC
 #define RADIO_XN297L
 #define RADIO_CHECK
+#endif
+#if (defined(SOFTSPI_3WIRE) + defined(SOFTSPI_4WIRE) + defined(SOFTSPI_NONE) + defined(HARDSPI_3WIRE)) > 1
+#error "Select exactly one SPI backend for CH32V005"
 #endif
 
 // VOLTAGE DIVIDER

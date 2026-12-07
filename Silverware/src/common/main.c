@@ -267,10 +267,15 @@ serial_init();
 imu_init();
 
 #ifdef FLASH_SAVE2
-// read accelerometer calibration values from option bytes ( 2* 8bit)
+// read accelerometer calibration values ( 2* 8bit)
 extern float accelcal[3];
+#if defined(CH32V005)
+ accelcal[0] = flash2_readdata( 0 ) - 127;
+ accelcal[1] = flash2_readdata( 1 ) - 127;
+#else
  accelcal[0] = flash2_readdata( OB->DATA0 ) - 127;
  accelcal[1] = flash2_readdata( OB->DATA1 ) - 127;
+#endif
 #endif
 				   
 

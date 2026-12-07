@@ -169,6 +169,9 @@
 #ifdef CH32V005_test_board
 #define FPV_PIN GPIO_Pin_4
 #define FPV_PORT GPIOD
+#if defined(FPV_ON) && (defined(RX_DSMX_2048) || defined(RX_DSM2_1024))
+#error "FPV_ON and DSM bind both use PD4 on CH32V005_test_board; disable FPV_ON for DSM"
+#endif
 #else
 #define FPV_PIN GPIO_Pin_13
 #define FPV_PORT GPIOA

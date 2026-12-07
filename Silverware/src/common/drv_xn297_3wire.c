@@ -5,7 +5,7 @@
 #include "xn297.h"
 #include "defines.h"
 
-#ifdef SOFTSPI_3WIRE
+#if defined(SOFTSPI_3WIRE) || defined(HARDSPI_3WIRE)
 
 extern void mosi_input( void);
 extern int spi_recvbyte( void);

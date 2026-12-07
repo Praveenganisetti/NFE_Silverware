@@ -21,7 +21,7 @@ SPL_SRC = $(wildcard $(SPL_DIR)/Peripheral/src/*.c) \
 	$(SPL_DIR)/User/system_ch32v00X.c \
 	$(SPL_DIR)/Startup/startup_ch32v00X.S
 
-DEFS = -DUSE_STDPERIPH_DRIVER -DCH32V005
+DEFS = -DUSE_STDPERIPH_DRIVER -DCH32V005 -DDISABLE_OVERCLOCK
 
 CFLAGS = -march=rv32ec_zmmul -mabi=ilp32e -Os -g \
 	-ffunction-sections -fdata-sections -fno-common \

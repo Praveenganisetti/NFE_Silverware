@@ -85,6 +85,7 @@
 #define RX_NRF24_BAYANG_TELEMETRY
 // #define RX_BAYANG_BLE_APP
 // #define RX_BAYANG_PROTOCOL_TELEMETRY_AUTOBIND
+// #define SERIAL_ENABLE
 
 // *************Transmitter Type Selection
 // #define USE_STOCK_TX

@@ -29,6 +29,12 @@ void adc_init(void)
 	ADC_InitStructure.ADC_NbrOfChannel = 1;
 	ADC_Init(ADC1, &ADC_InitStructure);
 
+	// Battery monitoring is a slow single-shot read. The CH32 "ADC clock mode"
+	// (ADCCLK = PCLK2 via RCC_ADC_CLK_MODE) and the over-1M sample mode are for
+	// high-speed sampling and are not used here. Keep the prescaled ADCCLK
+	// (PCLK2/6 = 8MHz) and the longest sample time for the high-Z divider.
+	ADC_Sample_ModeConfig(ADC1, ADC_Sample_NoOver_1M_Mode);
+
 	ADC_Cmd(ADC1, ENABLE);
 	ADC_BufferCmd(ADC1, DISABLE);
 
